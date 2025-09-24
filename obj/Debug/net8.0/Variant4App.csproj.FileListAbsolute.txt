@@ -1,0 +1,15 @@
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.AssemblyInfoInputs.cache
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.AssemblyInfo.cs
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.csproj.CoreCompileInputs.cache
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.sourcelink.json
+C:\Users\meshok\source\repos\Variant4App\bin\Debug\net8.0\Variant4App.exe
+C:\Users\meshok\source\repos\Variant4App\bin\Debug\net8.0\Variant4App.deps.json
+C:\Users\meshok\source\repos\Variant4App\bin\Debug\net8.0\Variant4App.runtimeconfig.json
+C:\Users\meshok\source\repos\Variant4App\bin\Debug\net8.0\Variant4App.dll
+C:\Users\meshok\source\repos\Variant4App\bin\Debug\net8.0\Variant4App.pdb
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.dll
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\refint\Variant4App.dll
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.pdb
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\Variant4App.genruntimeconfig.cache
+C:\Users\meshok\source\repos\Variant4App\obj\Debug\net8.0\ref\Variant4App.dll
